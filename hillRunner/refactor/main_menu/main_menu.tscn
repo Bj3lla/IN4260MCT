@@ -10,42 +10,44 @@
 [node name="MainMenu" type="Node2D" unique_id=722506892]
 script = ExtResource("1_11dv2")
 
-[node name="World" parent="." instance=ExtResource("2_world")]
+[node name="World" parent="." unique_id=1897116081 instance=ExtResource("2_world")]
 
-[node name="Camera" type="Camera2D" parent="."]
+[node name="Camera" type="Camera2D" parent="." unique_id=605713895]
 position = Vector2(0, 350)
 zoom = Vector2(0.8, 0.8)
 
-[node name="Ui" type="CanvasLayer" parent="."]
+[node name="Ui" type="CanvasLayer" parent="." unique_id=841013861]
 
-[node name="Box" type="VBoxContainer" parent="Ui"]
+[node name="Box" type="VBoxContainer" parent="Ui" unique_id=385114573]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-alignment = 1
 theme_override_constants/separation = 16
+alignment = 1
 
-[node name="Title" type="Label" parent="Ui/Box"]
+[node name="Title" type="Label" parent="Ui/Box" unique_id=315382653]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.95686275, 0.84705883, 1)
 theme_override_font_sizes/font_size = 96
 text = "Hill Ball"
 horizontal_alignment = 1
 
-[node name="Ball" type="HBoxContainer" parent="Ui/Box"]
+[node name="Ball" type="HBoxContainer" parent="Ui/Box" unique_id=1638274569]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="Ui/Box/Ball"]
+[node name="Label" type="Label" parent="Ui/Box/Ball" unique_id=302791424]
+modulate = Color(0.13725491, 0.10980392, 0.27058825, 1)
+self_modulate = Color(0.13725491, 0.10980392, 0.27058825, 1)
 custom_minimum_size = Vector2(110, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.95686275, 0.84705883, 1)
 theme_override_font_sizes/font_size = 26
 text = "Ball"
 
-[node name="Rigid" type="Button" parent="Ui/Box/Ball"]
+[node name="Rigid" type="Button" parent="Ui/Box/Ball" unique_id=1765794529]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(170, 0)
 layout_mode = 2
@@ -55,7 +57,7 @@ toggle_mode = true
 button_group = SubResource("ButtonGroup_ball")
 text = "Rigid"
 
-[node name="Soft" type="Button" parent="Ui/Box/Ball"]
+[node name="Soft" type="Button" parent="Ui/Box/Ball" unique_id=527526805]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(170, 0)
 layout_mode = 2
@@ -65,18 +67,18 @@ toggle_mode = true
 button_group = SubResource("ButtonGroup_ball")
 text = "Soft"
 
-[node name="Mode" type="HBoxContainer" parent="Ui/Box"]
+[node name="Mode" type="HBoxContainer" parent="Ui/Box" unique_id=1278550298]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="Ui/Box/Mode"]
+[node name="Label" type="Label" parent="Ui/Box/Mode" unique_id=98609698]
 custom_minimum_size = Vector2(110, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.95686275, 0.84705883, 1)
 theme_override_font_sizes/font_size = 26
 text = "Mode"
 
-[node name="FreePlay" type="Button" parent="Ui/Box/Mode"]
+[node name="FreePlay" type="Button" parent="Ui/Box/Mode" unique_id=1013541819]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(170, 0)
 layout_mode = 2
@@ -86,7 +88,7 @@ toggle_mode = true
 button_group = SubResource("ButtonGroup_mode")
 text = "Free play"
 
-[node name="Timed" type="Button" parent="Ui/Box/Mode"]
+[node name="Timed" type="Button" parent="Ui/Box/Mode" unique_id=408076751]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(170, 0)
 layout_mode = 2
@@ -96,7 +98,7 @@ toggle_mode = true
 button_group = SubResource("ButtonGroup_mode")
 text = "1 minute"
 
-[node name="Play" type="Button" parent="Ui/Box"]
+[node name="Play" type="Button" parent="Ui/Box" unique_id=166426465]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(240, 0)
 layout_mode = 2
@@ -105,7 +107,7 @@ focus_mode = 0
 theme_override_font_sizes/font_size = 34
 text = "Play"
 
-[node name="Hint" type="Label" parent="Ui/Box"]
+[node name="Hint" type="Label" parent="Ui/Box" unique_id=1189899761]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.95686275, 0.84705883, 0.7)
 theme_override_font_sizes/font_size = 18

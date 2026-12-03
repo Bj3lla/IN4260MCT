@@ -86,6 +86,7 @@ func _ready() -> void:
 	_result.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	_result.add_theme_font_size_override("font_size", 48)
 	_result.add_theme_color_override("font_color", TEXT_COLOR)
+	_result.add_theme_color_override("font_outline_color", OUTLINE_COLOR)
 	_result.hide()
 	add_child(_result)
 
